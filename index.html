@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pala Deepak | Data Science Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-950 text-gray-100">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-10 py-5 bg-gray-900 sticky top-0 z-50">
+    <h1 class="text-xl font-bold tracking-wide">Deepak</h1>
+    <div class="space-x-6 text-sm">
+      <a href="#about" class="hover:text-blue-400">About</a>
+      <a href="#skills" class="hover:text-blue-400">Skills</a>
+      <a href="#projects" class="hover:text-blue-400">Projects</a>
+      <a href="#contact" class="hover:text-blue-400">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="h-[90vh] flex flex-col justify-center items-center text-center px-6">
+    <h2 class="text-5xl font-bold mb-4">Hi, I'm Deepak 👋</h2>
+    <p class="text-lg text-gray-400 max-w-xl">
+      Data Science student specializing in AI, Machine Learning, and Data Analytics.
+      I build intelligent systems and turn data into meaningful insights.
+    </p>
+    <div class="mt-6 space-x-4">
+      <a href="#projects" class="bg-blue-500 px-6 py-2 rounded-xl hover:bg-blue-600">View Work</a>
+      <a href="#contact" class="border border-gray-600 px-6 py-2 rounded-xl hover:border-blue-400">Contact</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="px-10 py-16 max-w-5xl mx-auto">
+    <h3 class="text-3xl font-semibold mb-6">About Me</h3>
+    <p class="text-gray-400 leading-relaxed">
+      I am a Data Science student with a strong interest in AI-driven automation and machine learning. 
+      I have hands-on experience in building data-driven solutions, working with real-world datasets, 
+      and creating visualizations that support decision-making. I enjoy solving complex problems and 
+      collaborating in team environments.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-gray-900 py-16 px-10">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-3xl font-semibold mb-10">Skills</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-gray-800 p-6 rounded-2xl">
+          <h4 class="font-semibold mb-2">Languages</h4>
+          <p class="text-gray-400">Python, MySQL, HTML, CSS</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-2xl">
+          <h4 class="font-semibold mb-2">Data & Visualization</h4>
+          <p class="text-gray-400">Matplotlib, Seaborn, Power BI, Tableau</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-2xl">
+          <h4 class="font-semibold mb-2">Tools</h4>
+          <p class="text-gray-400">Jupyter Notebook, VS Code, GitHub</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-2xl">
+          <h4 class="font-semibold mb-2">Core Skills</h4>
+          <p class="text-gray-400">Data Analysis, Problem Solving, Team Collaboration</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="px-10 py-16 max-w-6xl mx-auto">
+    <h3 class="text-3xl font-semibold mb-10">Projects</h3>
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="bg-gray-900 p-6 rounded-2xl hover:scale-105 transition">
+        <h4 class="text-xl font-bold mb-2">Election Data Analysis</h4>
+        <p class="text-gray-400 mb-3">Analyzed voting trends and demographic insights using multi-year datasets.</p>
+        <span class="text-sm text-blue-400">Python • SQL • Visualization</span>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-2xl hover:scale-105 transition">
+        <h4 class="text-xl font-bold mb-2">Garbage Classification (DL)</h4>
+        <p class="text-gray-400 mb-3">CNN-based model to classify recyclable and non-recyclable waste.</p>
+        <span class="text-sm text-blue-400">Python • OpenCV • Deep Learning</span>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-2xl hover:scale-105 transition">
+        <h4 class="text-xl font-bold mb-2">Business Data Dashboards</h4>
+        <p class="text-gray-400 mb-3">Built dashboards to convert raw data into business insights.</p>
+        <span class="text-sm text-blue-400">Power BI • Tableau</span>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-2xl hover:scale-105 transition">
+        <h4 class="text-xl font-bold mb-2">GenAI Data Analytics</h4>
+        <p class="text-gray-400 mb-3">Used AI tools for automated analysis and predictive modeling.</p>
+        <span class="text-sm text-blue-400">Python • GenAI</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-900 py-16 text-center">
+    <h3 class="text-3xl font-semibold mb-4">Get In Touch</h3>
+    <p class="text-gray-400 mb-6">Open to internships and opportunities in Data Science & AI.</p>
+    <p class="mb-2">📧 paladeepak11@gmail.com</p>
+    <p class="mb-4">📞 +91 6302346505</p>
+    <div class="space-x-4">
+      <a href="#" class="text-blue-400 hover:underline">LinkedIn</a>
+      <a href="#" class="text-blue-400 hover:underline">GitHub</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500 text-sm">
+    © 2026 Pala Deepak • Built with professionalism 🚀
+  </footer>
+
+</body>
+</html>
